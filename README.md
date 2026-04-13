@@ -106,5 +106,3 @@ Proyek ini dilisensikan di bawah **MIT License** - lihat file [LICENSE](LICENSE)
 ### Tips Tambahan:
 * Pastikan Anda menambahkan file `LICENSE` (biasanya MIT) di root folder.
 * Ganti *placeholder* gambar di bagian screenshots dengan tangkapan layar asli aplikasi Anda untuk meningkatkan kepercayaan calon pengguna/kontributor.
-
-Apakah ada modul spesifik lain yang ingin Anda tambahkan ke dalam daftar fitur di atas?
